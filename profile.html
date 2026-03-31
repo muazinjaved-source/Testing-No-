@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Profile | B2B Dropshipping Platform</title>
+    <!-- Bootstrap 5 CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <!-- FontAwesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+
+    <div class="wrapper d-flex">
+        <!-- Sidebar -->
+        <nav id="sidebar">
+            <div class="sidebar-header d-flex align-items-center">
+                <i class="fas fa-shipping-fast fa-2x text-secondary me-2"></i>
+                <h4 class="mb-0 fw-bold">B2B <span class="text-secondary">Drop</span></h4>
+            </div>
+            <ul class="list-unstyled components">
+                <li><a href="dashboard.html"><i class="fas fa-th-large"></i> Dashboard</a></li>
+                <li><a href="products.html"><i class="fas fa-box"></i> Products</a></li>
+                <li><a href="categories.html"><i class="fas fa-tags"></i> Categories</a></li>
+                <li><a href="orders.html"><i class="fas fa-shopping-cart"></i> Orders</a></li>
+                <li><a href="deposits.html"><i class="fas fa-wallet"></i> Deposits</a></li>
+                <li><a href="tickets.html"><i class="fas fa-headset"></i> Tickets</a></li>
+                <li class="active"><a href="profile.html"><i class="fas fa-user-circle"></i> Profile</a></li>
+                <li class="mt-5"><a href="login.html" class="text-danger"><i class="fas fa-sign-out-alt"></i> Logout</a></li>
+            </ul>
+        </nav>
+
+        <!-- Page Content -->
+        <div id="content">
+            <!-- Top Navbar -->
+            <nav class="navbar navbar-expand-lg navbar-light glass-card mb-4">
+                <div class="container-fluid">
+                    <button type="button" id="sidebarCollapse" class="btn btn-light"><i class="fas fa-align-left"></i></button>
+                    <div class="ms-auto d-flex align-items-center">
+                        <div class="user-avatar me-2">M</div>
+                        <p class="mb-0 fw-bold text-dark small d-none d-md-block">Muazin Store</p>
+                    </div>
+                </div>
+            </nav>
+
+            <!-- Profile Content -->
+            <div class="container-fluid">
+                <div class="row g-4">
+                    <!-- Profile Card -->
+                    <div class="col-md-4">
+                        <div class="glass-card p-4 text-center">
+                            <div class="user-avatar mx-auto mb-3" style="width: 100px; height: 100px; font-size: 40px;">M</div>
+                            <h4 class="fw-bold mb-1">Muazin Javed</h4>
+                            <p class="text-muted small mb-4">muazinjaved@gmail.com</p>
+                            <div class="d-flex justify-content-center gap-2 mb-4">
+                                <span class="badge bg-primary-subtle text-primary px-3 py-2">Seller</span>
+                                <span class="badge bg-success-subtle text-success px-3 py-2">Verified</span>
+                            </div>
+                            <hr class="my-4">
+                            <div class="text-start">
+                                <h6 class="fw-bold small text-uppercase text-muted mb-3">Account Info</h6>
+                                <div class="mb-3">
+                                    <p class="mb-0 small text-muted">Store Name</p>
+                                    <p class="mb-0 fw-bold">Muazin Store</p>
+                                </div>
+                                <div class="mb-3">
+                                    <p class="mb-0 small text-muted">Joined Date</p>
+                                    <p class="mb-0 fw-bold">March 15, 2026</p>
+                                </div>
+                                <div class="mb-3">
+                                    <p class="mb-0 small text-muted">Total Orders</p>
+                                    <p class="mb-0 fw-bold">1,450</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Profile Settings -->
+                    <div class="col-md-8">
+                        <div class="glass-card p-4 mb-4">
+                            <h5 class="fw-bold mb-4">Personal Details</h5>
+                            <form action="#" class="needs-validation" novalidate>
+                                <div class="row g-3">
+                                    <div class="col-md-6">
+                                        <label for="fname" class="form-label">Full Name</label>
+                                        <input type="text" class="form-control" id="fname" value="Muazin Javed" required>
+                                    </div>
+                                    <div class="col-md-6">
+                                        <label for="email" class="form-label">Email Address</label>
+                                        <input type="email" class="form-control" id="email" value="muazinjaved@gmail.com" readonly>
+                                    </div>
+                                    <div class="col-md-6">
+                                        <label for="phone" class="form-label">Phone Number</label>
+                                        <input type="text" class="form-control" id="phone" value="+1 234 567 890" required>
+                                    </div>
+                                    <div class="col-md-6">
+                                        <label for="store" class="form-label">Store Name</label>
+                                        <input type="text" class="form-control" id="store" value="Muazin Store" required>
+                                    </div>
+                                    <div class="col-12">
+                                        <label for="address" class="form-label">Address</label>
+                                        <textarea class="form-control" id="address" rows="3" required>123 Business Ave, Tech City</textarea>
+                                    </div>
+                                </div>
+                                <button type="submit" class="btn btn-neon px-4 py-2 fw-bold mt-4">UPDATE PROFILE</button>
+                            </form>
+                        </div>
+
+                        <div class="glass-card p-4">
+                            <h5 class="fw-bold mb-4">Change Password</h5>
+                            <form action="#" class="needs-validation" novalidate>
+                                <div class="row g-3">
+                                    <div class="col-md-6">
+                                        <label for="curr-pass" class="form-label">Current Password</label>
+                                        <input type="password" class="form-control" id="curr-pass" required>
+                                    </div>
+                                    <div class="col-md-6"></div>
+                                    <div class="col-md-6">
+                                        <label for="new-pass" class="form-label">New Password</label>
+                                        <input type="password" class="form-control" id="new-pass" required>
+                                    </div>
+                                    <div class="col-md-6">
+                                        <label for="conf-pass" class="form-label">Confirm New Password</label>
+                                        <input type="password" class="form-control" id="conf-pass" required>
+                                    </div>
+                                </div>
+                                <button type="submit" class="btn btn-neon px-4 py-2 fw-bold mt-4">CHANGE PASSWORD</button>
+                            </form>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Footer -->
+            <footer class="container-fluid">
+                <div class="text-center text-muted small">&copy; 2026 B2B Dropshipping Platform. All rights reserved.</div>
+            </footer>
+        </div>
+    </div>
+
+    <!-- Bootstrap 5 JS Bundle -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+    <!-- Custom JS -->
+    <script src="assets/js/main.js"></script>
+</body>
+</html>

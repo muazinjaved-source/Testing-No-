@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Categories | B2B Dropshipping Platform</title>
+    <!-- Bootstrap 5 CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <!-- FontAwesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+
+    <div class="wrapper d-flex">
+        <!-- Sidebar -->
+        <nav id="sidebar">
+            <div class="sidebar-header d-flex align-items-center">
+                <i class="fas fa-shipping-fast fa-2x text-secondary me-2"></i>
+                <h4 class="mb-0 fw-bold">B2B <span class="text-secondary">Drop</span></h4>
+            </div>
+            <ul class="list-unstyled components">
+                <li><a href="dashboard.html"><i class="fas fa-th-large"></i> Dashboard</a></li>
+                <li><a href="products.html"><i class="fas fa-box"></i> Products</a></li>
+                <li class="active"><a href="categories.html"><i class="fas fa-tags"></i> Categories</a></li>
+                <li><a href="orders.html"><i class="fas fa-shopping-cart"></i> Orders</a></li>
+                <li><a href="deposits.html"><i class="fas fa-wallet"></i> Deposits</a></li>
+                <li><a href="tickets.html"><i class="fas fa-headset"></i> Tickets</a></li>
+                <li><a href="profile.html"><i class="fas fa-user-circle"></i> Profile</a></li>
+                <li class="mt-5"><a href="login.html" class="text-danger"><i class="fas fa-sign-out-alt"></i> Logout</a></li>
+            </ul>
+        </nav>
+
+        <!-- Page Content -->
+        <div id="content">
+            <!-- Top Navbar -->
+            <nav class="navbar navbar-expand-lg navbar-light glass-card mb-4">
+                <div class="container-fluid">
+                    <button type="button" id="sidebarCollapse" class="btn btn-light"><i class="fas fa-align-left"></i></button>
+                    <div class="ms-auto d-flex align-items-center">
+                        <div class="user-avatar me-2">M</div>
+                        <p class="mb-0 fw-bold text-dark small d-none d-md-block">Muazin Store</p>
+                    </div>
+                </div>
+            </nav>
+
+            <!-- Categories Content -->
+            <div class="container-fluid">
+                <div class="mb-4">
+                    <h2 class="fw-bold mb-0">Product Categories</h2>
+                    <p class="text-muted">Browse products by their specific categories</p>
+                </div>
+
+                <div class="row g-4">
+                    <div class="col-md-4 col-lg-3">
+                        <div class="glass-card p-4 text-center h-100">
+                            <div class="bg-primary-subtle p-4 rounded-circle mx-auto mb-3" style="width: 80px; height: 80px; display: flex; align-items: center; justify-content: center;">
+                                <i class="fas fa-laptop text-primary fa-2x"></i>
+                            </div>
+                            <h5 class="fw-bold">Electronics</h5>
+                            <p class="text-muted small">Gadgets, accessories, and tech items.</p>
+                            <a href="products.html?cat=electronics" class="btn btn-light w-100 mt-2">View Products</a>
+                        </div>
+                    </div>
+                    <div class="col-md-4 col-lg-3">
+                        <div class="glass-card p-4 text-center h-100">
+                            <div class="bg-secondary-subtle p-4 rounded-circle mx-auto mb-3" style="width: 80px; height: 80px; display: flex; align-items: center; justify-content: center;">
+                                <i class="fas fa-tshirt text-secondary fa-2x"></i>
+                            </div>
+                            <h5 class="fw-bold">Fashion</h5>
+                            <p class="text-muted small">Clothing, shoes, and accessories.</p>
+                            <a href="products.html?cat=fashion" class="btn btn-light w-100 mt-2">View Products</a>
+                        </div>
+                    </div>
+                    <div class="col-md-4 col-lg-3">
+                        <div class="glass-card p-4 text-center h-100">
+                            <div class="bg-success-subtle p-4 rounded-circle mx-auto mb-3" style="width: 80px; height: 80px; display: flex; align-items: center; justify-content: center;">
+                                <i class="fas fa-home text-success fa-2x"></i>
+                            </div>
+                            <h5 class="fw-bold">Home & Living</h5>
+                            <p class="text-muted small">Decor, kitchenware, and furniture.</p>
+                            <a href="products.html?cat=home" class="btn btn-light w-100 mt-2">View Products</a>
+                        </div>
+                    </div>
+                    <div class="col-md-4 col-lg-3">
+                        <div class="glass-card p-4 text-center h-100">
+                            <div class="bg-info-subtle p-4 rounded-circle mx-auto mb-3" style="width: 80px; height: 80px; display: flex; align-items: center; justify-content: center;">
+                                <i class="fas fa-heart text-info fa-2x"></i>
+                            </div>
+                            <h5 class="fw-bold">Health & Beauty</h5>
+                            <p class="text-muted small">Skincare, makeup, and wellness.</p>
+                            <a href="products.html?cat=beauty" class="btn btn-light w-100 mt-2">View Products</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Footer -->
+            <footer class="container-fluid">
+                <div class="text-center text-muted small">&copy; 2026 B2B Dropshipping Platform. All rights reserved.</div>
+            </footer>
+        </div>
+    </div>
+
+    <!-- Bootstrap 5 JS Bundle -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+    <!-- Custom JS -->
+    <script src="assets/js/main.js"></script>
+</body>
+</html>

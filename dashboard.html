@@ -1,0 +1,301 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dashboard | B2B Dropshipping Platform</title>
+    <!-- Bootstrap 5 CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <!-- FontAwesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+
+    <div class="wrapper d-flex">
+        <!-- Sidebar -->
+        <nav id="sidebar">
+            <div class="sidebar-header d-flex align-items-center">
+                <i class="fas fa-shipping-fast fa-2x text-secondary me-2"></i>
+                <h4 class="mb-0 fw-bold">B2B <span class="text-secondary">Drop</span></h4>
+            </div>
+
+            <ul class="list-unstyled components">
+                <li class="active">
+                    <a href="dashboard.html"><i class="fas fa-th-large"></i> Dashboard</a>
+                </li>
+                <li>
+                    <a href="products.html"><i class="fas fa-box"></i> Products</a>
+                </li>
+                <li>
+                    <a href="categories.html"><i class="fas fa-tags"></i> Categories</a>
+                </li>
+                <li>
+                    <a href="orders.html"><i class="fas fa-shopping-cart"></i> Orders</a>
+                </li>
+                <li>
+                    <a href="deposits.html"><i class="fas fa-wallet"></i> Deposits</a>
+                </li>
+                <li>
+                    <a href="tickets.html"><i class="fas fa-headset"></i> Tickets</a>
+                </li>
+                <li>
+                    <a href="profile.html"><i class="fas fa-user-circle"></i> Profile</a>
+                </li>
+                <li class="mt-5">
+                    <a href="login.html" class="text-danger"><i class="fas fa-sign-out-alt"></i> Logout</a>
+                </li>
+            </ul>
+        </nav>
+
+        <!-- Page Content -->
+        <div id="content">
+            <!-- Top Navbar -->
+            <nav class="navbar navbar-expand-lg navbar-light glass-card mb-4">
+                <div class="container-fluid">
+                    <button type="button" id="sidebarCollapse" class="btn btn-light">
+                        <i class="fas fa-align-left"></i>
+                    </button>
+
+                    <div class="ms-auto d-flex align-items-center">
+                        <!-- Notifications -->
+                        <div class="dropdown me-3">
+                            <a class="nav-link dropdown-toggle position-relative" href="#" role="button" data-bs-toggle="dropdown">
+                                <i class="fas fa-bell fa-lg text-muted"></i>
+                                <span class="position-absolute top-0 start-100 translate-middle badge rounded-pill bg-danger">
+                                    3
+                                </span>
+                            </a>
+                            <ul class="dropdown-menu dropdown-menu-end glass-card border-0 shadow mt-3" style="width: 300px;">
+                                <li class="p-3 border-bottom fw-bold">Notifications</li>
+                                <li><a class="dropdown-item p-3 notification-item" href="#">
+                                    <div class="d-flex align-items-center">
+                                        <div class="bg-primary-subtle p-2 rounded-circle me-3">
+                                            <i class="fas fa-shopping-bag text-primary"></i>
+                                        </div>
+                                        <div>
+                                            <p class="mb-0 small fw-bold">New Order Received</p>
+                                            <small class="text-muted">Order #12345 has been placed</small>
+                                        </div>
+                                    </div>
+                                </a></li>
+                                <li><a class="dropdown-item p-3 notification-item" href="#">
+                                    <div class="d-flex align-items-center">
+                                        <div class="bg-success-subtle p-2 rounded-circle me-3">
+                                            <i class="fas fa-check-circle text-success"></i>
+                                        </div>
+                                        <div>
+                                            <p class="mb-0 small fw-bold">Deposit Approved</p>
+                                            <small class="text-muted">Your deposit of $500 was approved</small>
+                                        </div>
+                                    </div>
+                                </a></li>
+                                <li><a class="dropdown-item p-3 notification-item" href="#">
+                                    <div class="d-flex align-items-center">
+                                        <div class="bg-info-subtle p-2 rounded-circle me-3">
+                                            <i class="fas fa-ticket-alt text-info"></i>
+                                        </div>
+                                        <div>
+                                            <p class="mb-0 small fw-bold">Ticket Replied</p>
+                                            <small class="text-muted">Support replied to your ticket</small>
+                                        </div>
+                                    </div>
+                                </a></li>
+                                <li class="text-center p-2"><a href="#" class="text-primary small text-decoration-none">View All</a></li>
+                            </ul>
+                        </div>
+
+                        <!-- User Profile -->
+                        <div class="dropdown">
+                            <a class="d-flex align-items-center text-decoration-none dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown">
+                                <div class="user-avatar me-2">M</div>
+                                <div class="d-none d-md-block">
+                                    <p class="mb-0 fw-bold text-dark small">Muazin Store</p>
+                                    <small class="text-muted" style="font-size: 10px;">Seller Account</small>
+                                </div>
+                            </a>
+                            <ul class="dropdown-menu dropdown-menu-end glass-card border-0 shadow mt-3">
+                                <li><a class="dropdown-item" href="profile.html"><i class="fas fa-user me-2"></i> My Profile</a></li>
+                                <li><a class="dropdown-item" href="settings.html"><i class="fas fa-cog me-2"></i> Settings</a></li>
+                                <li><hr class="dropdown-divider"></li>
+                                <li><a class="dropdown-item text-danger" href="login.html"><i class="fas fa-sign-out-alt me-2"></i> Logout</a></li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </nav>
+
+            <!-- Dashboard Content -->
+            <div class="container-fluid">
+                <div class="d-flex justify-content-between align-items-center mb-4">
+                    <div>
+                        <h2 class="fw-bold mb-0">Seller Dashboard</h2>
+                        <p class="text-muted">Welcome back to your store overview</p>
+                    </div>
+                    <a href="deposits.html" class="btn btn-neon px-4 py-2 fw-bold">
+                        <i class="fas fa-plus-circle me-2"></i> NEW DEPOSIT
+                    </a>
+                </div>
+
+                <!-- Stats Cards -->
+                <div class="row g-4 mb-4">
+                    <div class="col-md-3">
+                        <div class="glass-card p-4 h-100 border-start border-primary border-4">
+                            <div class="d-flex justify-content-between align-items-center mb-3">
+                                <div class="bg-primary-subtle p-3 rounded-3">
+                                    <i class="fas fa-hand-holding-usd text-primary fa-lg"></i>
+                                </div>
+                                <span class="badge bg-success-subtle text-success">+12%</span>
+                            </div>
+                            <h6 class="text-muted mb-1">Today's Deposits</h6>
+                            <h3 class="fw-bold mb-0">$1,250</h3>
+                        </div>
+                    </div>
+                    <div class="col-md-3">
+                        <div class="glass-card p-4 h-100 border-start border-secondary border-4">
+                            <div class="d-flex justify-content-between align-items-center mb-3">
+                                <div class="bg-secondary-subtle p-3 rounded-3">
+                                    <i class="fas fa-wallet text-secondary fa-lg"></i>
+                                </div>
+                            </div>
+                            <h6 class="text-muted mb-1">Total Deposits</h6>
+                            <h3 class="fw-bold mb-0">$45,800</h3>
+                        </div>
+                    </div>
+                    <div class="col-md-3">
+                        <div class="glass-card p-4 h-100 border-start border-info border-4">
+                            <div class="d-flex justify-content-between align-items-center mb-3">
+                                <div class="bg-info-subtle p-3 rounded-3">
+                                    <i class="fas fa-shopping-cart text-info fa-lg"></i>
+                                </div>
+                                <span class="badge bg-danger-subtle text-danger">-5%</span>
+                            </div>
+                            <h6 class="text-muted mb-1">Total Orders</h6>
+                            <h3 class="fw-bold mb-0">1,450</h3>
+                        </div>
+                    </div>
+                    <div class="col-md-3">
+                        <div class="glass-card p-4 h-100 border-start border-accent border-4" style="border-color: var(--accent) !important;">
+                            <div class="d-flex justify-content-between align-items-center mb-3">
+                                <div class="bg-success-subtle p-3 rounded-3">
+                                    <i class="fas fa-box-open text-success fa-lg"></i>
+                                </div>
+                            </div>
+                            <h6 class="text-muted mb-1">Today's Orders</h6>
+                            <h3 class="fw-bold mb-0">24</h3>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Recent Activity & Charts Placeholder -->
+                <div class="row g-4">
+                    <div class="col-md-8">
+                        <div class="glass-card p-4 h-100">
+                            <div class="d-flex justify-content-between align-items-center mb-4">
+                                <h5 class="fw-bold mb-0">Sales Analytics</h5>
+                                <select class="form-select form-select-sm w-auto">
+                                    <option>Last 7 Days</option>
+                                    <option>Last 30 Days</option>
+                                </select>
+                            </div>
+                            <div class="text-center py-5">
+                                <i class="fas fa-chart-line fa-5x text-light mb-3"></i>
+                                <p class="text-muted">Chart visualization will be integrated here</p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-md-4">
+                        <div class="glass-card p-4 h-100">
+                            <h5 class="fw-bold mb-4">Recent Orders</h5>
+                            <div class="list-group list-group-flush">
+                                <div class="list-group-item bg-transparent border-0 px-0 mb-3">
+                                    <div class="d-flex align-items-center">
+                                        <img src="https://picsum.photos/seed/p1/50/50" class="rounded-3 me-3" alt="">
+                                        <div class="flex-grow-1">
+                                            <h6 class="mb-0 fw-bold">Wireless Earbuds</h6>
+                                            <small class="text-muted">Order #8821 • $45.00</small>
+                                        </div>
+                                        <span class="status-badge status-pending">Pending</span>
+                                    </div>
+                                </div>
+                                <div class="list-group-item bg-transparent border-0 px-0 mb-3">
+                                    <div class="d-flex align-items-center">
+                                        <img src="https://picsum.photos/seed/p2/50/50" class="rounded-3 me-3" alt="">
+                                        <div class="flex-grow-1">
+                                            <h6 class="mb-0 fw-bold">Smart Watch V2</h6>
+                                            <small class="text-muted">Order #8820 • $120.00</small>
+                                        </div>
+                                        <span class="status-badge status-shipped">Shipped</span>
+                                    </div>
+                                </div>
+                                <div class="list-group-item bg-transparent border-0 px-0 mb-3">
+                                    <div class="d-flex align-items-center">
+                                        <img src="https://picsum.photos/seed/p3/50/50" class="rounded-3 me-3" alt="">
+                                        <div class="flex-grow-1">
+                                            <h6 class="mb-0 fw-bold">Gaming Mouse</h6>
+                                            <small class="text-muted">Order #8819 • $35.00</small>
+                                        </div>
+                                        <span class="status-badge status-delivered">Delivered</span>
+                                    </div>
+                                </div>
+                            </div>
+                            <a href="orders.html" class="btn btn-light w-100 mt-3">View All Orders</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Footer -->
+            <footer class="container-fluid">
+                <div class="row">
+                    <div class="col-md-4 mb-4 mb-md-0">
+                        <h5 class="fw-bold mb-3">B2B Dropshipping</h5>
+                        <p class="text-muted small">The most reliable supplier platform for Daraz and local sellers in the region. Scale your business with ease.</p>
+                        <div class="d-flex">
+                            <a href="#" class="btn btn-light btn-sm me-2"><i class="fab fa-facebook-f"></i></a>
+                            <a href="#" class="btn btn-light btn-sm me-2"><i class="fab fa-twitter"></i></a>
+                            <a href="#" class="btn btn-light btn-sm"><i class="fab fa-instagram"></i></a>
+                        </div>
+                    </div>
+                    <div class="col-md-2 mb-4 mb-md-0">
+                        <h6 class="fw-bold mb-3">Quick Links</h6>
+                        <ul class="list-unstyled small">
+                            <li class="mb-2"><a href="products.html" class="text-muted text-decoration-none">Products</a></li>
+                            <li class="mb-2"><a href="orders.html" class="text-muted text-decoration-none">Orders</a></li>
+                            <li class="mb-2"><a href="deposits.html" class="text-muted text-decoration-none">Deposits</a></li>
+                        </ul>
+                    </div>
+                    <div class="col-md-2 mb-4 mb-md-0">
+                        <h6 class="fw-bold mb-3">Support</h6>
+                        <ul class="list-unstyled small">
+                            <li class="mb-2"><a href="tickets.html" class="text-muted text-decoration-none">Help Center</a></li>
+                            <li class="mb-2"><a href="tickets.html" class="text-muted text-decoration-none">Open Ticket</a></li>
+                            <li class="mb-2"><a href="#" class="text-muted text-decoration-none">FAQs</a></li>
+                        </ul>
+                    </div>
+                    <div class="col-md-4">
+                        <h6 class="fw-bold mb-3">Contact Us</h6>
+                        <ul class="list-unstyled small">
+                            <li class="mb-2 text-muted"><i class="fas fa-map-marker-alt me-2"></i> 123 Business Ave, Tech City</li>
+                            <li class="mb-2 text-muted"><i class="fas fa-phone me-2"></i> +1 234 567 890</li>
+                            <li class="mb-2 text-muted"><i class="fas fa-envelope me-2"></i> support@b2bdrop.com</li>
+                        </ul>
+                    </div>
+                </div>
+                <hr class="my-4 text-muted">
+                <div class="text-center text-muted small">
+                    &copy; 2026 B2B Dropshipping Platform. All rights reserved.
+                </div>
+            </footer>
+        </div>
+    </div>
+
+    <!-- Bootstrap 5 JS Bundle -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+    <!-- Custom JS -->
+    <script src="assets/js/main.js"></script>
+</body>
+</html>

@@ -1,0 +1,3 @@
+# .htaccess for /config and /includes
+Order Deny,Allow
+Deny from all

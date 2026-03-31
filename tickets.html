@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Support Tickets | B2B Dropshipping Platform</title>
+    <!-- Bootstrap 5 CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <!-- FontAwesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+
+    <div class="wrapper d-flex">
+        <!-- Sidebar -->
+        <nav id="sidebar">
+            <div class="sidebar-header d-flex align-items-center">
+                <i class="fas fa-shipping-fast fa-2x text-secondary me-2"></i>
+                <h4 class="mb-0 fw-bold">B2B <span class="text-secondary">Drop</span></h4>
+            </div>
+            <ul class="list-unstyled components">
+                <li><a href="dashboard.html"><i class="fas fa-th-large"></i> Dashboard</a></li>
+                <li><a href="products.html"><i class="fas fa-box"></i> Products</a></li>
+                <li><a href="categories.html"><i class="fas fa-tags"></i> Categories</a></li>
+                <li><a href="orders.html"><i class="fas fa-shopping-cart"></i> Orders</a></li>
+                <li><a href="deposits.html"><i class="fas fa-wallet"></i> Deposits</a></li>
+                <li class="active"><a href="tickets.html"><i class="fas fa-headset"></i> Tickets</a></li>
+                <li><a href="profile.html"><i class="fas fa-user-circle"></i> Profile</a></li>
+                <li class="mt-5"><a href="login.html" class="text-danger"><i class="fas fa-sign-out-alt"></i> Logout</a></li>
+            </ul>
+        </nav>
+
+        <!-- Page Content -->
+        <div id="content">
+            <!-- Top Navbar -->
+            <nav class="navbar navbar-expand-lg navbar-light glass-card mb-4">
+                <div class="container-fluid">
+                    <button type="button" id="sidebarCollapse" class="btn btn-light"><i class="fas fa-align-left"></i></button>
+                    <div class="ms-auto d-flex align-items-center">
+                        <div class="user-avatar me-2">M</div>
+                        <p class="mb-0 fw-bold text-dark small d-none d-md-block">Muazin Store</p>
+                    </div>
+                </div>
+            </nav>
+
+            <!-- Tickets Content -->
+            <div class="container-fluid">
+                <div class="row g-4">
+                    <!-- Create Ticket Form -->
+                    <div class="col-md-5">
+                        <div class="glass-card p-4">
+                            <h4 class="fw-bold mb-4">Create New Ticket</h4>
+                            <form action="#" class="needs-validation" novalidate>
+                                <div class="mb-3">
+                                    <label for="subject" class="form-label">Subject</label>
+                                    <input type="text" class="form-control" id="subject" placeholder="e.g. Order #12345 Issue" required>
+                                    <div class="invalid-feedback">Please enter a subject.</div>
+                                </div>
+                                <div class="mb-3">
+                                    <label for="category" class="form-label">Category</label>
+                                    <select class="form-select" id="category" required>
+                                        <option value="" selected disabled>Select Category</option>
+                                        <option value="order">Order Related</option>
+                                        <option value="deposit">Deposit Related</option>
+                                        <option value="product">Product Related</option>
+                                        <option value="other">Other</option>
+                                    </select>
+                                    <div class="invalid-feedback">Please select a category.</div>
+                                </div>
+                                <div class="mb-4">
+                                    <label for="message" class="form-label">Message</label>
+                                    <textarea class="form-control" id="message" rows="5" placeholder="Describe your issue in detail..." required></textarea>
+                                    <div class="invalid-feedback">Please enter your message.</div>
+                                </div>
+                                <button type="submit" class="btn btn-neon w-100 py-3 fw-bold">
+                                    OPEN TICKET <i class="fas fa-paper-plane ms-2"></i>
+                                </button>
+                            </form>
+                        </div>
+                    </div>
+
+                    <!-- Tickets List -->
+                    <div class="col-md-7">
+                        <div class="glass-card p-4 h-100">
+                            <h4 class="fw-bold mb-4">My Tickets</h4>
+                            <div class="table-responsive">
+                                <table class="table table-hover align-middle">
+                                    <thead class="bg-light">
+                                        <tr>
+                                            <th class="py-3 border-0">Ticket ID</th>
+                                            <th class="py-3 border-0">Subject</th>
+                                            <th class="py-3 border-0">Status</th>
+                                            <th class="py-3 border-0">Replies</th>
+                                            <th class="py-3 border-0 text-center">Action</th>
+                                        </tr>
+                                    </thead>
+                                    <tbody>
+                                        <tr>
+                                            <td class="fw-bold">#TKT-8821</td>
+                                            <td>Order #12345 delay issue</td>
+                                            <td><span class="badge bg-success-subtle text-success rounded-pill px-3">Open</span></td>
+                                            <td>2 Replies</td>
+                                            <td class="text-center"><a href="#" class="btn btn-light btn-sm"><i class="fas fa-eye"></i></a></td>
+                                        </tr>
+                                        <tr>
+                                            <td class="fw-bold">#TKT-8820</td>
+                                            <td>Deposit not showing in wallet</td>
+                                            <td><span class="badge bg-danger-subtle text-danger rounded-pill px-3">Closed</span></td>
+                                            <td>1 Reply</td>
+                                            <td class="text-center"><a href="#" class="btn btn-light btn-sm"><i class="fas fa-eye"></i></a></td>
+                                        </tr>
+                                        <tr>
+                                            <td class="fw-bold">#TKT-8819</td>
+                                            <td>Product stock inquiry</td>
+                                            <td><span class="badge bg-danger-subtle text-danger rounded-pill px-3">Closed</span></td>
+                                            <td>3 Replies</td>
+                                            <td class="text-center"><a href="#" class="btn btn-light btn-sm"><i class="fas fa-eye"></i></a></td>
+                                        </tr>
+                                    </tbody>
+                                </table>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Footer -->
+            <footer class="container-fluid">
+                <div class="text-center text-muted small">&copy; 2026 B2B Dropshipping Platform. All rights reserved.</div>
+            </footer>
+        </div>
+    </div>
+
+    <!-- Bootstrap 5 JS Bundle -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+    <!-- Custom JS -->
+    <script src="assets/js/main.js"></script>
+</body>
+</html>
